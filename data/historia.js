@@ -38,6 +38,36 @@ window.HISTORIA = {
       ]
     },
     {
+      "carpeta": "2025-09-01-el-inicio-de-todo",
+      "fecha": "2025-10-01",
+      "titulo": "La primera vez que pasamos juntos",
+      "lugar": "",
+      "texto": "El mes de Octubre fue un mes en el cual ya te habias olvidado de mi rostro, eso me dijiste y fue allí en donde tuve que imprimmir un gato que tenia de foto de perfil para que me reconozcas, jsjajsa mientras yo seguía recordandote. Pero la historia no acaba allí.",
+      "descripcion": "Pues justo para nuestra suerte tuvimos un hueco en nuestros horarios en los que podríamos pasar y tus amigos no pasaban, y pues yo solía estar en la U y fue el malentendido de no organizarnos bien para vernos y pensaste que no quería verte pero si quería y pues después fue que nos vimos, dijimos que jugaríamos ping pong (spoiler: nunca lo hicimos), también te seguía preguntando sobre tus gustos, lo de la música, que nunca iba a sacarte la personalidad en base a tus gustos musicales pero en realidad tu música varía mucho. \n\n Y fue el día 6 de octubre que nos volvimos a ver, ",
+      "fotos": [
+        {
+          "src": "01.webp",
+          "w": 1600,
+          "h": 1200
+        },
+        {
+          "src": "02.webp",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "src": "03.webp",
+          "w": 1600,
+          "h": 1200
+        },
+        {
+          "src": "04.webp",
+          "w": 1600,
+          "h": 1200
+        }
+      ]
+    },
+    {
       "carpeta": "2024-01-20-nuestro-hogar",
       "fecha": "2024-01-20",
       "titulo": "Nuestro hogar",
