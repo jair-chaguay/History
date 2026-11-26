@@ -8,6 +8,36 @@ window.HISTORIA = {
   "cierre": "Gracias por ser parte de mi vida y por hacerme sentir tan especial. Quisiera seguir estando en tu vida y hacer que cada día sea mejor que el anterior.",
   "momentos": [
     {
+      "carpeta": "2025-09-01-el-inicio-de-todo",
+      "fecha": "2025-09-01",
+      "titulo": "El inicio de todo",
+      "lugar": "",
+      "texto": "Pues como tu y yo sabemos todo inició un día cualquiera en el gimnasio de la Espol, cuando me fui con ustedes y hablando con Jordy de algo de estadística decidiste dirigirme la palabra y preguntarme y a su vez molestarme con el tema de que era negro, me dijiste panda",
+      "descripcion": "Luego de eso, unos días después te vi y entrene contigo y conversamos para luego verte la semana siguiente cuando tenias examen y allí que me siguieras molestando a tu manera, lograste cerrarle la boca a la gente que diría que no podías y tuviste la mejor técnica de todas, eres genial, de allí me fui contigo con tu amiga Tifanny y Katherine, y pues te me reiste por el tema de que andaba cojo\n\n Posterior a eso me dijiste lo de estadística y te pase el número, y criticaste mi foto de perfil y yo iba a ver la tuya y la quitaste eras tu y tu gata Su, recuerdo todo eso, y de alli estuvimos hablando lo suyo siempre preguntando yo cosas con el fin de no hacer morir la conversación. \n\n Preguntamos cosas sobre colores favoritos, comida, e incluso del genshin, me preguntaste si no te molestaría que me hablaras de eso, y claramente te dije que no y además te puse la condición de que si no te molestará que yo te hable de lo que a mi me gusta, jsjs recuerdo que me doxeaste aún así, que loco eso todo empezó porque me preguntaste si era foráneo. \n\n Otra cosa que recuerdo es que un día de flores amarillas dibuje unas flores y esas flores te las envie con un personaje de Genshin, con bennet y despues con otros personajes.",
+      "fotos": [
+        {
+          "src": "01.webp",
+          "w": 1600,
+          "h": 1200
+        },
+        {
+          "src": "02.webp",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "src": "03.webp",
+          "w": 1600,
+          "h": 1200
+        },
+        {
+          "src": "04.webp",
+          "w": 1600,
+          "h": 1200
+        }
+      ]
+    },
+    {
       "carpeta": "2024-01-20-nuestro-hogar",
       "fecha": "2024-01-20",
       "titulo": "Nuestro hogar",
