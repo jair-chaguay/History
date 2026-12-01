@@ -322,6 +322,48 @@ window.HISTORIA = {
           "h": 1600
         }
       ]
+    },
+    {
+      "carpeta": "2026-03-01-Cumpleaños",
+      "fecha": "2026-03-01",
+      "titulo": "Mi cumpleaños",
+      "lugar": "",
+      "texto": "Pues este mes no empezó muy bien ya que el mes de febrero lo terminamos en realidad con problemas y creo que allí fue algo que debi notar que todo estaba cambiando y además de que en este mes fue el mes que entre al trabajo y todo empezó a empeorarse, además de que después de eso irías al PAE que también nos alejaríamos de a poco, a pesar de todas las cosas :c",
+      "descripcion": "Además de eso iniciando ese mes fue que me enfermé también y te lo había comentado ",
+      "fotos": [
+        {
+          "src": "01.webp",
+          "w": 1600,
+          "h": 1200,
+          "texto": "El primer atardecer"
+        },
+        {
+          "src": "02.webp",
+          "w": 1600,
+          "h": 1200,
+          "texto": "Aquí nos perdimos buscando el hotel 😂"
+        },
+        {
+          "src": "03.webp",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "src": "04.webp",
+          "w": 1600,
+          "h": 1200
+        },
+        {
+          "src": "05.webp",
+          "w": 1600,
+          "h": 1200
+        },
+        {
+          "src": "06.webp",
+          "w": 1200,
+          "h": 1600
+        }
+      ]
     }
   ]
 };
