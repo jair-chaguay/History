@@ -194,35 +194,15 @@ window.HISTORIA = {
       "fotos": [
         {
           "src": "01.webp",
-          "w": 1600,
-          "h": 1200,
+          "w": 488,
+          "h": 458,
           "texto": "El primer atardecer"
         },
         {
           "src": "02.webp",
           "w": 1600,
-          "h": 1200,
+          "h": 683,
           "texto": "Aquí nos perdimos buscando el hotel 😂"
-        },
-        {
-          "src": "03.webp",
-          "w": 1200,
-          "h": 1600
-        },
-        {
-          "src": "04.webp",
-          "w": 1600,
-          "h": 1200
-        },
-        {
-          "src": "05.webp",
-          "w": 1600,
-          "h": 1200
-        },
-        {
-          "src": "06.webp",
-          "w": 1200,
-          "h": 1600
         }
       ]
     },
@@ -236,35 +216,25 @@ window.HISTORIA = {
       "fotos": [
         {
           "src": "01.webp",
-          "w": 1600,
-          "h": 1200,
+          "w": 643,
+          "h": 494,
           "texto": "El primer atardecer"
         },
         {
           "src": "02.webp",
-          "w": 1600,
-          "h": 1200,
+          "w": 1131,
+          "h": 1600,
           "texto": "Aquí nos perdimos buscando el hotel 😂"
         },
         {
           "src": "03.webp",
-          "w": 1200,
-          "h": 1600
+          "w": 1145,
+          "h": 803
         },
         {
           "src": "04.webp",
-          "w": 1600,
-          "h": 1200
-        },
-        {
-          "src": "05.webp",
-          "w": 1600,
-          "h": 1200
-        },
-        {
-          "src": "06.webp",
-          "w": 1200,
-          "h": 1600
+          "w": 616,
+          "h": 475
         }
       ]
     },
