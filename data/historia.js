@@ -8,6 +8,33 @@ window.HISTORIA = {
   "cierre": "Gracias por ser parte de mi vida y por hacerme sentir tan especial. Quisiera seguir estando en tu vida y hacer que cada día sea mejor que el anterior.",
   "momentos": [
     {
+      "carpeta": "2025-08-28-nos-conocimos",
+      "fecha": "2025-08-28",
+      "titulo": "El día que nos conocimos",
+      "lugar": "Gimnasio de Espol",
+      "texto": "No cuento con foto de ese día, pero sí recuerdo que bueno en realidad nuestra primera interacción fue pidiendote alternar una máquina y te fuiste molesta y enojada, de allí en relidad nuestra primera charla fue después cuando me dijiste negro, panda y así. Siempre tuviste esas ocurrencias",
+      "descripcion": "Ese día me hablaste porque mencione cosas de estadística y tu la ibas a ver y allí pidieron que agregaran música, de allí la siguiente vez que hablamos fue cuando tuviste tu examen de entrenamiento de fuerza, y pues te burlaste de mi por andar cojo, jsjsjs siempre fuiste así, me gusto eso de ti \n Y pues de allí fue que me diste tu número que no querías darme, pero empezo nuestro primer mensaje",
+      "fotos": [
+        {
+          "src": "01.webp",
+          "w": 600,
+          "h": 600,
+          "texto": "La primera foto que nos tomamos 🥹"
+        },
+        {
+          "src": "02.webp",
+          "w": 738,
+          "h": 1600,
+          "texto": "Ya no nos separamos en toda la noche"
+        },
+        {
+          "src": "03.webp",
+          "w": 738,
+          "h": 1600
+        }
+      ]
+    },
+    {
       "carpeta": "2025-09-01-el-inicio-de-todo",
       "fecha": "2025-09-01",
       "titulo": "El inicio de todo",
@@ -64,88 +91,6 @@ window.HISTORIA = {
           "src": "04.webp",
           "w": 1600,
           "h": 1200
-        }
-      ]
-    },
-    {
-      "carpeta": "2024-01-20-nuestro-hogar",
-      "fecha": "2024-01-20",
-      "titulo": "Nuestro hogar",
-      "lugar": "Nuestro departamento",
-      "texto": "Las primeras llaves, cajas por todas partes y la primera cena sentados en el piso.",
-      "descripcion": "Las primeras llaves, cajas por todas partes y la primera cena sentados en el piso porque todavía no teníamos mesa.",
-      "fotos": [
-        {
-          "src": "01.webp",
-          "w": 1600,
-          "h": 1200
-        },
-        {
-          "src": "02.webp",
-          "w": 1200,
-          "h": 1600
-        },
-        {
-          "src": "03.webp",
-          "w": 1600,
-          "h": 1200
-        },
-        {
-          "src": "04.webp",
-          "w": 1600,
-          "h": 1200
-        }
-      ]
-    },
-    {
-      "carpeta": "2025-04-30-cuarto-aniversario",
-      "fecha": "2025-04-30",
-      "titulo": "Cuatro años juntos",
-      "lugar": "",
-      "texto": "Una cena sencilla, una carta escrita a mano y la promesa de seguir eligiéndonos.",
-      "descripcion": "Cuatro años. Una cena sencilla, una carta escrita a mano y la promesa de seguir eligiéndonos todos los días.",
-      "fotos": [
-        {
-          "src": "01.webp",
-          "w": 1200,
-          "h": 1600
-        },
-        {
-          "src": "02.webp",
-          "w": 1600,
-          "h": 1200
-        },
-        {
-          "src": "03.webp",
-          "w": 1600,
-          "h": 1200
-        }
-      ]
-    },
-    {
-      "carpeta": "2025-08-28-nos-conocimos",
-      "fecha": "2025-08-28",
-      "titulo": "El día que nos conocimos",
-      "lugar": "Gimnasio de Espol",
-      "texto": "No cuento con foto de ese día, pero sí recuerdo que bueno en realidad nuestra primera interacción fue pidiendote alternar una máquina y te fuiste molesta y enojada, de allí en relidad nuestra primera charla fue después cuando me dijiste negro, panda y así. Siempre tuviste esas ocurrencias",
-      "descripcion": "Ese día me hablaste porque mencione cosas de estadística y tu la ibas a ver y allí pidieron que agregaran música, de allí la siguiente vez que hablamos fue cuando tuviste tu examen de entrenamiento de fuerza, y pues te burlaste de mi por andar cojo, jsjsjs siempre fuiste así, me gusto eso de ti \n Y pues de allí fue que me diste tu número que no querías darme, pero empezo nuestro primer mensaje",
-      "fotos": [
-        {
-          "src": "01.webp",
-          "w": 600,
-          "h": 600,
-          "texto": "La primera foto que nos tomamos 🥹"
-        },
-        {
-          "src": "02.webp",
-          "w": 738,
-          "h": 1600,
-          "texto": "Ya no nos separamos en toda la noche"
-        },
-        {
-          "src": "03.webp",
-          "w": 738,
-          "h": 1600
         }
       ]
     },
@@ -327,6 +272,48 @@ window.HISTORIA = {
       "carpeta": "2026-03-01-Cumpleaños",
       "fecha": "2026-03-01",
       "titulo": "Mi cumpleaños",
+      "lugar": "",
+      "texto": "Pues este mes no empezó muy bien ya que el mes de febrero lo terminamos en realidad con problemas y creo que allí fue algo que debi notar que todo estaba cambiando y además de que en este mes fue el mes que entre al trabajo y todo empezó a empeorarse, además de que después de eso irías al PAE que también nos alejaríamos de a poco, a pesar de todas las cosas :c",
+      "descripcion": "Además de eso iniciando ese mes fue que me enfermé también y te lo había comentado ",
+      "fotos": [
+        {
+          "src": "01.webp",
+          "w": 1600,
+          "h": 1200,
+          "texto": "El primer atardecer"
+        },
+        {
+          "src": "02.webp",
+          "w": 1600,
+          "h": 1200,
+          "texto": "Aquí nos perdimos buscando el hotel 😂"
+        },
+        {
+          "src": "03.webp",
+          "w": 1200,
+          "h": 1600
+        },
+        {
+          "src": "04.webp",
+          "w": 1600,
+          "h": 1200
+        },
+        {
+          "src": "05.webp",
+          "w": 1600,
+          "h": 1200
+        },
+        {
+          "src": "06.webp",
+          "w": 1200,
+          "h": 1600
+        }
+      ]
+    },
+    {
+      "carpeta": "2026-04-01-Salida",
+      "fecha": "2026-04-01",
+      "titulo": "Nuestra salida juntos",
       "lugar": "",
       "texto": "Pues este mes no empezó muy bien ya que el mes de febrero lo terminamos en realidad con problemas y creo que allí fue algo que debi notar que todo estaba cambiando y además de que en este mes fue el mes que entre al trabajo y todo empezó a empeorarse, además de que después de eso irías al PAE que también nos alejaríamos de a poco, a pesar de todas las cosas :c",
       "descripcion": "Además de eso iniciando ese mes fue que me enfermé también y te lo había comentado ",
